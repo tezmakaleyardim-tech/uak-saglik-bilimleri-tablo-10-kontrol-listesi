@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "title": "ÜAK Sağlık Bilimleri (Tablo 10) Doçentlik Özet Kuralları",
+    "period": "2026 Ekim Dönemi",
+    "source_platform": "https://docentlikrehberi.com/",
+    "official_reference_page": "https://docentlikrehberi.com/kaynak/tablo-10",
+    "calculator_url": "https://docentlikrehberi.com/araclar/puan-hesaplayici",
+    "disclaimer": "Bilgilendirme amaçlıdır; bağlayıcı kaynak ÜAK resmî mevzuatı ve güncel kılavuzudur.",
+    "license": "CC-BY-4.0"
+  },
+  "core_thresholds": {
+    "minimum_total_points": 100,
+    "minimum_post_phd_or_specialty_points": 90,
+    "minimum_foreign_language_score": 55,
+    "madde_1_minimum_points": 40,
+    "thesis_publications_count_towards_90_rule": false
+  },
+  "journal_point_tiers_reference": [
+    { "tier": "Q1 (SCIE/SSCI)", "base_points": 30 },
+    { "tier": "Q2 (SCIE/SSCI)", "base_points": 20 },
+    { "tier": "Q3 (SCIE/SSCI)", "base_points": 15 },
+    { "tier": "Q4 (SCIE/SSCI)", "base_points": 10 },
+    { "tier": "ESCI / Scopus", "base_points": 10 },
+    { "tier": "TR Dizin", "base_points": 10 },
+    { "tier": "Diğer Uluslararası İndeksler", "base_points": 5 },
+    { "tier": "Diğer Ulusal Hakemli Dergi", "base_points": 4 }
+  ],
+  "interactive_tools": [
+    { "name": "Puan Hesaplayıcı", "url": "https://docentlikrehberi.com/araclar/puan-hesaplayici" },
+    { "name": "Dosya Ön Kontrolü", "url": "https://docentlikrehberi.com/araclar/dosya-on-kontrol" },
+    { "name": "Yazar Payı Hesaplayıcı", "url": "https://docentlikrehberi.com/araclar/yazar-payi" },
+    { "name": "Başlıca Yazar Kontrolü", "url": "https://docentlikrehberi.com/araclar/baslica-yazar-miyim" },
+    { "name": "Sık Yapılan Hata Dedektörü", "url": "https://docentlikrehberi.com/araclar/hata-dedektoru" },
+    { "name": "Dergi Doğrulama", "url": "https://docentlikrehberi.com/araclar/dergi-dogrulama" },
+    { "name": "Tablo 10 Değişiklikleri", "url": "https://docentlikrehberi.com/araclar/tablo-degisiklikleri" },
+    { "name": "Üniversite Atama Karşılaştırıcı", "url": "https://docentlikrehberi.com/araclar/universite-karsilastir" }
+  ]
+}
